@@ -1,0 +1,22 @@
+[Unit]
+Description=Homepage Dashboard Hub
+After=network.target
+
+[Service]
+Type=simple
+User=homepage-sso
+Group=homepage-sso
+ExecStart=/usr/local/homepage-sso/bin/homepage-sso
+Environment=DATA_DIR=/usr/local/homepage-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/homepage-sso/data /usr/local/homepage-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
