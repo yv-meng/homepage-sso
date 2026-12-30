@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/homepage-sso/bin/gateway_server.py --app homepage-sso --adapter homepage
