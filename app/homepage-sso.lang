@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: Homepage 的 TOS 认证网关、访问审计与 webhook 事件入口；把服务/书签/配置/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: Homepage 的 TOS 认证网关、访问审计与 webhook 事件入口；把服务/书签/配置/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: Homepage 的 TOS 认证网关、访问审计与 webhook 事件入口；把服务/书签/配置/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: Homepage 的 TOS 认证网关、访问审计与 webhook 事件入口；把服务/书签/配置/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Homepage Dashboard Hub"
+auth = "Awa"
+descript = "Homepage Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homepage. Normalizes service, bookmark, config, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homepage-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
